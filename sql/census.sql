@@ -23,7 +23,7 @@ JOIN `bigquery-public-data.census_bureau_acs.county_2020_5yr` c
 -- All 3,111 counties matched.
 
 
--- 2. Average shift by Hispanic share
+-- 2. Average shift by Hispanic share   
 SELECT
   CASE
     WHEN pct_hispanic < 10 THEN '1. under 10%'
